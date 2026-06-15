@@ -1,7 +1,0 @@
-IAM_CREDENTIALS.txt
-.terraform/
-.terraform.lock.hcl
-terraform.tfstate
-terraform.tfstate.backup
-eschool-key
-eschool-key.pub

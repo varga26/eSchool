@@ -42,3 +42,8 @@ terraform.rc
 # Optional: ignore plan files saved before destroying Terraform configuration
 # Uncomment the line below if you want to ignore planout files.
 # planout
+
+# Custom deployment secrets
+eschool-deployment/IAM_CREDENTIALS.txt
+eschool-deployment/terraform/eschool-key
+eschool-deployment/terraform/eschool-key.pub
